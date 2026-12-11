@@ -1,14 +1,19 @@
-# Scoop bucket for rustyfiles
+# Scoop bucket for Rusty Explorer
 
-[rustyfiles](https://github.com/gelenmedya/rustyfiles) is a fast file manager for Windows, written in Rust.
+[Rusty Explorer](https://github.com/Vatthanachai/rusty-explorer) is a fast file manager for Windows, written in Rust.
 
 ```
-scoop bucket add rustyfiles https://github.com/gelenmedya/scoop-rustyfiles
-scoop install rustyfiles/rustyfiles
+scoop bucket add rusty-explorer https://github.com/Vatthanachai/scoop-rustyfiles
+scoop install rusty-explorer/rusty-explorer
 ```
 
-`scoop update rustyfiles` brings new versions: this bucket follows the GitHub releases by itself (the portable zip of each release).
+`scoop update rusty-explorer` brings new versions: this bucket follows the GitHub releases by itself (the portable zip of
+each release, x64 and ARM64).
 
-Settings live in `%APPDATA%\rustyfiles`, so they stay through updates.
+The first release with a portable zip is the one after 1.2.0; until it is out, `scoop install` cannot download 1.2.0.
 
-Problems with rustyfiles itself go to its [issues](https://github.com/gelenmedya/rustyfiles/issues).
+Settings live in the `data` folder of the install, which Scoop keeps through updates.
+
+The old `rustyfiles` manifest is in `deprecated/`: it installed gelenmedya/rustyfiles and is no longer updated.
+
+Problems with Rusty Explorer itself go to its [issues](https://github.com/Vatthanachai/rusty-explorer/issues).

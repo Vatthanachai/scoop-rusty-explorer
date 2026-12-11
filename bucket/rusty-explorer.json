@@ -1,0 +1,38 @@
+{
+    "version": "1.2.0",
+    "description": "A fast file manager for Windows, written in Rust.",
+    "homepage": "https://github.com/Vatthanachai/rusty-explorer",
+    "license": "MIT",
+    "notes": "Settings live in the data folder, which Scoop keeps across updates (persist).",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Vatthanachai/rusty-explorer/releases/download/v1.2.0/rusty-explorer-v1.2.0-win-x64-Portable.zip"
+        },
+        "arm64": {
+            "url": "https://github.com/Vatthanachai/rusty-explorer/releases/download/v1.2.0/rusty-explorer-v1.2.0-win-arm64-Portable.zip"
+        }
+    },
+    "shortcuts": [
+        [
+            "Rusty Explorer.exe",
+            "Rusty Explorer"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/Vatthanachai/rusty-explorer"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Vatthanachai/rusty-explorer/releases/download/v$version/rusty-explorer-v$version-win-x64-Portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/Vatthanachai/rusty-explorer/releases/download/v$version/rusty-explorer-v$version-win-arm64-Portable.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}

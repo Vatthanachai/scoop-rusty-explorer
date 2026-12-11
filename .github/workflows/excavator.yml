@@ -3,7 +3,7 @@ name: Excavator
 on:
   workflow_dispatch:
   schedule:
-    # run every 4 hours: picks up a new rustyfiles release and updates bucket/rustyfiles.json
+    # run every 4 hours: picks up a new Rusty Explorer release and updates bucket/rusty-explorer.json
     - cron: '20 */4 * * *'
 
 permissions:
