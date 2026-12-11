@@ -3,7 +3,7 @@
 [Rusty Explorer](https://github.com/Vatthanachai/rusty-explorer) is a fast file manager for Windows, written in Rust.
 
 ```
-scoop bucket add rusty-explorer https://github.com/Vatthanachai/scoop-rustyfiles
+scoop bucket add rusty-explorer https://github.com/Vatthanachai/scoop-rusty-explorer
 scoop install rusty-explorer/rusty-explorer
 ```
 
